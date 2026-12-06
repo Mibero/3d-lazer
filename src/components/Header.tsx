@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { Menu, X, Phone, Send } from "lucide-react";
 
 const navLinks = [
+  { href: "#promo", label: "Акция" },
   { href: "#services", label: "Услуги" },
   { href: "#gallery", label: "Работы" },
   { href: "#calculator", label: "Калькулятор" },
@@ -18,15 +20,16 @@ export default function Header({ onOpenForm }: { onOpenForm: () => void }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 shrink-0">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-[#00d4ff] to-[#ff6b35] flex items-center justify-center font-bold text-[#111320] text-sm">
-              3D
-            </div>
-            <div className="hidden sm:block">
-              <div className="text-white font-semibold text-sm leading-tight">
-                3D Лазер
-              </div>
-              <div className="text-gray-500 text-xs">Лаборатория</div>
+          <a href="#" className="flex items-center shrink-0">
+            <div className="rounded-lg bg-[#333553]/80 p-1 ring-1 ring-white/10">
+              <Image
+                src="/images/logo-header.png"
+                alt="3D Лазер — лаборатория"
+                width={44}
+                height={44}
+                priority
+                className="h-9 w-9 sm:h-10 sm:w-10"
+              />
             </div>
           </a>
 

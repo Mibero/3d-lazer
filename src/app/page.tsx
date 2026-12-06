@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import Services from "@/components/Services";
+import LaptopCustom from "@/components/LaptopCustom";
 import HowWeWork from "@/components/HowWeWork";
 import Prices from "@/components/Prices";
 import AvitoReviews from "@/components/AvitoReviews";
@@ -33,6 +34,7 @@ export default function Home() {
       <main>
         <Hero onCalcClick={scrollToCalc} />
         <Marquee />
+        <LaptopCustom onOpenForm={() => setFormOpen(true)} />
         <Services onOpenForm={() => setFormOpen(true)} />
         <HowWeWork />
         <Prices onOpenForm={() => setFormOpen(true)} />

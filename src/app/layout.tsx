@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     canonical: "https://3d-lazer.moscow",
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
-    apple: "/favicon.svg",
+    icon: "/favicon-logo.png",
+    shortcut: "/favicon-logo.png",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "3D Лазер Лаборатория — Лазерная резка, гравировка, 3D-печать",
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/favicon.svg",
-        width: 32,
-        height: 32,
+        url: "/favicon-logo.png",
+        width: 512,
+        height: 512,
         alt: "3D Лазер Лаборатория",
       },
     ],
