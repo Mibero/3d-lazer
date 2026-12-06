@@ -8,12 +8,7 @@ const inter = Inter({
   subsets: ["latin", "cyrillic"],
 });
 
-// ============================================================
-// ВСТАВЬТЕ ВАШИ ID СЧЁТЧИКОВ СЮДА:
-// ============================================================
 const YANDEX_COUNTER_ID = "110392001";
-const GOOGLE_ANALYTICS_ID = "G-XXXXXXXXXX"; // <-- замените на ID из Google Analytics
-// ============================================================
 
 export const metadata: Metadata = {
   title: "3D Лазер Лаборатория — Лазерная резка, гравировка, 3D-печать в Москве",
@@ -74,36 +69,32 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "3D Лазер Лаборатория",
+  name: "3д Лазер",
   description: "Лаборатория лазерных технологий и 3D-печати. Лазерная резка, гравировка, маркировка. 3D-печать FDM, моделирование.",
   url: "https://3d-lazer.moscow",
-  telephone: "+7-966-189-45-59",
+  telephone: "+7 (966) 189-45-59",
   email: "i@mibero.ru",
+  image: "https://3d-lazer.moscow/favicon-logo.png",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "ПГТ Андреевка, д. 29, стр. 1",
+    streetAddress: "п. г. т. Андреевка, 29, стр. 1",
     addressLocality: "Зеленоград",
     addressRegion: "Москва",
     addressCountry: "RU",
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 55.976293,
-    longitude: 37.148081,
+    latitude: 55.976267,
+    longitude: 37.147026,
   },
+  areaServed: ["Зеленоград", "Москва", "Московская область"],
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
     opens: "10:00",
     closes: "20:00",
   },
-  priceRange: "$$",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    reviewCount: "70",
-    bestRating: "5",
-  },
+  priceRange: "₽₽",
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Услуги лаборатории",
@@ -151,6 +142,7 @@ const jsonLd = {
     ],
   },
   sameAs: [
+    "https://yandex.ru/maps/org/3d_lazer/3430501824/",
     "https://t.me/LazerLabZel",
     "https://www.avito.ru/brands/a2ad7a610d266ddeb5ccd49e3c76752c",
   ],
@@ -171,8 +163,8 @@ export default function RootLayout({
         <meta name="theme-color" content="#111320" />
         <meta name="geo.region" content="RU-MOW" />
         <meta name="geo.placename" content="Зеленоград" />
-        <meta name="geo.position" content="55.976293;37.148081" />
-        <meta name="ICBM" content="55.976293, 37.148081" />
+        <meta name="geo.position" content="55.976267;37.147026" />
+        <meta name="ICBM" content="55.976267, 37.147026" />
       </head>
       <body className="min-h-full flex flex-col text-white font-[family-name:var(--font-inter)]">
         {/* === Яндекс.Метрика === */}
@@ -201,21 +193,6 @@ export default function RootLayout({
           </div>
         </noscript>
         {/* === End Яндекс.Метрика === */}
-
-        {/* === Google Analytics === */}
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ANALYTICS_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GOOGLE_ANALYTICS_ID}');
-          `}
-        </Script>
-        {/* === End Google Analytics === */}
 
         {children}
       </body>
